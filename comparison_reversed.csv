@@ -1,0 +1,26 @@
+input_type,algorithm,array_size,runs,wall_time_ms,cpu_time_ms,peak_memory_mb,rank
+reversed,Bubble Sort,1000,5,29.179,29.178,0.0002,5
+reversed,Selection Sort,1000,5,10.479,10.481,0.0003,3
+reversed,Insertion Sort,1000,5,21.175,21.154,0.0001,4
+reversed,Merge Sort,1000,5,0.851,0.852,0.0081,1
+reversed,Quick Sort,1000,5,1.017,1.018,0.0006,2
+reversed,Bubble Sort,5000,5,1070.583,1065.577,0.0002,5
+reversed,Selection Sort,5000,5,308.123,304.947,0.0003,3
+reversed,Insertion Sort,5000,5,813.523,810.677,0.0001,4
+reversed,Merge Sort,5000,5,6.734,6.690,0.0387,1
+reversed,Quick Sort,5000,5,8.083,8.085,0.0007,2
+reversed,Bubble Sort,10000,5,4482.602,4457.965,0.0002,5
+reversed,Selection Sort,10000,5,1468.104,1456.317,0.0003,3
+reversed,Insertion Sort,10000,5,3001.320,2973.038,0.0001,4
+reversed,Merge Sort,10000,5,17.848,17.840,0.0769,1
+reversed,Quick Sort,10000,5,17.978,17.977,0.0009,2
+reversed,Bubble Sort,50000,0,skipped,skipped,skipped,
+reversed,Selection Sort,50000,0,skipped,skipped,skipped,
+reversed,Insertion Sort,50000,0,skipped,skipped,skipped,
+reversed,Merge Sort,50000,5,87.662,87.414,0.3821,1
+reversed,Quick Sort,50000,5,108.104,106.131,0.0009,2
+reversed,Bubble Sort,100000,0,skipped,skipped,skipped,
+reversed,Selection Sort,100000,0,skipped,skipped,skipped,
+reversed,Insertion Sort,100000,0,skipped,skipped,skipped,
+reversed,Merge Sort,100000,5,188.052,184.527,0.7636,1
+reversed,Quick Sort,100000,5,211.354,210.387,0.0010,2

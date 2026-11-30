@@ -1,0 +1,26 @@
+input_type,algorithm,array_size,runs,wall_time_ms,cpu_time_ms,peak_memory_mb,rank
+random,Bubble Sort,1000,5,29.632,29.562,0.0002,5
+random,Selection Sort,1000,5,12.551,12.538,0.0003,3
+random,Insertion Sort,1000,5,13.519,13.483,0.0001,4
+random,Merge Sort,1000,5,1.170,1.174,0.0081,1
+random,Quick Sort,1000,5,1.365,1.366,0.0006,2
+random,Bubble Sort,5000,5,879.717,878.190,0.0002,5
+random,Selection Sort,5000,5,304.039,303.828,0.0003,3
+random,Insertion Sort,5000,5,385.589,384.201,0.0001,4
+random,Merge Sort,5000,5,7.668,7.673,0.0387,1
+random,Quick Sort,5000,5,8.289,8.292,0.0007,2
+random,Bubble Sort,10000,5,3352.102,3333.790,0.0002,5
+random,Selection Sort,10000,5,1545.779,1534.605,0.0003,3
+random,Insertion Sort,10000,5,1672.373,1656.995,0.0001,4
+random,Merge Sort,10000,5,30.095,30.103,0.0769,2
+random,Quick Sort,10000,5,18.096,18.098,0.0008,1
+random,Bubble Sort,50000,0,skipped,skipped,skipped,
+random,Selection Sort,50000,0,skipped,skipped,skipped,
+random,Insertion Sort,50000,0,skipped,skipped,skipped,
+random,Merge Sort,50000,5,89.794,89.783,0.3821,1
+random,Quick Sort,50000,5,100.974,100.915,0.0010,2
+random,Bubble Sort,100000,0,skipped,skipped,skipped,
+random,Selection Sort,100000,0,skipped,skipped,skipped,
+random,Insertion Sort,100000,0,skipped,skipped,skipped,
+random,Merge Sort,100000,5,197.167,197.127,0.7636,1
+random,Quick Sort,100000,5,239.875,236.335,0.0010,2
