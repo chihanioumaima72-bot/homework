@@ -1,6 +1,6 @@
 # Sorting Algorithms: Implementation, Performance Measurement and Comparison
 
-- **Author(s):  chihani oumaima **
+- **Author:  chihani oumaima **
 - **Academic year:** 2026/2027
 - **Module:** Algorithms and Data Structures Dr. Sabri Ghazi
 - **University:** Université Badji Mokhtar – Annaba, Computer Science Department
